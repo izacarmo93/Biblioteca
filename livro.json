@@ -1,0 +1,26 @@
+[
+    {
+        "tituloLivro": "Dom Casmurro",
+        "autor": "Machado de Assis",
+        "anoPublicado": 1899,
+        "qtdExemplares": 5
+    },
+    {
+        "tituloLivro": "1984",
+        "autor": "George Orwell",
+        "anoPublicado": 1949,
+        "qtdExemplares": 8
+    },
+    {
+        "tituloLivro": "Harry Potter e a Pedra Filosofal",
+        "autor": "J.K. Rowling",
+        "anoPublicado": 1997,
+        "qtdExemplares": 10
+    },
+    {
+        "tituloLivro": "Harry Potter e a Ordem da Fenix",
+        "autor": "J.K. Rowling",
+        "anoPublicado": 2003,
+        "qtdExemplares": 10
+    }
+]
